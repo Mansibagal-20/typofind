@@ -1,4 +1,4 @@
-# Company search
+# TypoFind
 
 Find a company by its name, old name or company number, even when it's misspelt. Built as a take-home project over a list of 600 made-up companies.
 
